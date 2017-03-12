@@ -1,0 +1,1 @@
+cf set-health-check hangifbot none
